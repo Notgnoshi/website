@@ -21,6 +21,11 @@ docker compose --profile prod up -d
 docker compose --profile prod logs -f
 ```
 
+### Container image
+
+Every push builds the site into an image from the `Dockerfile`. A push to `master` also publishes it
+as `ghcr.io/notgnoshi/website:latest`.
+
 ### Debugging URL rewrites
 
 To debug Nginx redirection rules, you can modify/run
